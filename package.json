@@ -11,20 +11,20 @@
   },
   "dependencies": {
     "@heroku-cli/command": "13.0.1",
-    "@heroku/http-call": "^5.4.0",
-    "@oclif/core": "^4.3.0",
     "@heroku/heroku-cli-util": "^10.8.0",
+    "@heroku/http-call": "^5.4.0",
     "@inquirer/external-editor": "^3.0.3",
+    "@oclif/core": "^4.3.0",
     "get-stdin": "^10.0.0",
     "tsheredoc": "^1.0.1"
   },
   "devDependencies": {
-    "@heroku-cli/test-utils": "^0.3.0",
+    "@heroku-cli/test-utils": "^1.0.5",
     "@types/node": "25.9.2",
     "@vitest/coverage-v8": "^4.1.8",
+    "@vitest/eslint-plugin": "^1.6.27",
     "eslint": "^9.39.4",
     "eslint-config-oclif": "^6.0.144",
-    "eslint-plugin-vitest": "^0.5.4",
     "nock": "^14.0.1",
     "oclif": "^4.23.4",
     "rimraf": "^6.1.3",
@@ -64,9 +64,6 @@
   "type": "module",
   "overrides": {
     "@oclif/core": {
-      "minimatch": "^11.0.10"
-    },
-    "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.10"
     }
   }
