@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.0.5](https://github.com/heroku/heroku-api-plugin/compare/plugin-api-v4.0.4...plugin-api-v4.0.5) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#213](https://github.com/heroku/heroku-api-plugin/issues/213)) ([2d0a845](https://github.com/heroku/heroku-api-plugin/commit/2d0a845512ab6c018cd23f74476b5ba04c484bac))
+* bump glob and rimraf ([#214](https://github.com/heroku/heroku-api-plugin/issues/214)) ([418aaa7](https://github.com/heroku/heroku-api-plugin/commit/418aaa7d617dd909db0970b02c77624d96840af2))
+* bump ws from 8.21.0 to 8.23.1 ([#215](https://github.com/heroku/heroku-api-plugin/issues/215)) ([8452cf0](https://github.com/heroku/heroku-api-plugin/commit/8452cf0919ff926294942d378b6f92ed1a012d92))
+* override minimatch and glob to patched majors (security) ([#217](https://github.com/heroku/heroku-api-plugin/issues/217)) ([833d40e](https://github.com/heroku/heroku-api-plugin/commit/833d40ec3c8777be36696e5fd009aac246e021a5))
+
 ## [4.0.4](https://github.com/heroku/heroku-api-plugin/compare/plugin-api-v4.0.3...plugin-api-v4.0.4) (2026-11-18)
 
 
